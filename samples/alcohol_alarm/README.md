@@ -14,7 +14,7 @@ millivolts, and estimated PPM.
 
 ## Hardware
 
-- A Seven board
+- A Seven nRF9151 board
 - An [OLED B Click](https://www.mikroe.com/oled-b-click) installed in mikroBUS
   socket 1
 - An [Alcohol Click](https://www.mikroe.com/alcohol-click) installed in

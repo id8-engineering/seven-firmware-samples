@@ -1,6 +1,6 @@
-# Getting started with Seven
+# Getting started with Seven nRF9151
 
-[Seven](https://seven.id8-engineering.io) is an open-source platform for
+[Seven nRF9151](https://seven.id8-engineering.io) is an open-source platform for
 prototyping low-power cellular IoT devices with the Nordic Semiconductor
 nRF9151 and Zephyr Project.
 
@@ -12,14 +12,14 @@ workspace, build and flash the application, and verify its output over UART.
 
 ### Hardware
 
-- A Seven board
+- A Seven nRF9151 board
 - A [Raspberry Pi Debug Probe](https://www.raspberrypi.com/products/debug-probe/)
 - A USB cable for the debug probe
-- A 6–36 V DC power supply for Seven
+- A 6–36 V DC power supply for Seven nRF9151
 
 The debug probe provides the SWD programming connection and the UART console
 connection. The board design and other hardware resources are available in the
-[Seven hardware repository](https://github.com/id8-engineering/seven-hardware).
+[Seven nRF9151 hardware repository](https://github.com/id8-engineering/seven-hardware).
 
 ### Development machine
 
@@ -37,10 +37,10 @@ The nRF Util installation page lists any platform-specific prerequisites.
 
 ## 1. Connect the hardware
 
-1. Connect the debug probe's SWD cable to the `DEBUG` connector on Seven.
-2. Connect the debug probe's UART cable to the `UART` connector on Seven.
+1. Connect the debug probe's SWD cable to the `DEBUG` connector on Seven nRF9151.
+2. Connect the debug probe's UART cable to the `UART` connector on Seven nRF9151.
 3. Connect the debug probe to your development machine over USB.
-4. Connect a 6–36 V DC power supply to Seven.
+4. Connect a 6–36 V DC power supply to Seven nRF9151.
 
 ## 2. Install the nRF Connect SDK
 
@@ -84,7 +84,8 @@ Initialize the west workspace from this repository:
 west init -m https://github.com/id8-engineering/seven-firmware-samples --mr main .
 ```
 
-Enter the repository and fetch the nRF Connect SDK and Seven board support:
+Enter the repository and fetch the nRF Connect SDK and board support for
+Seven nRF9151:
 
 ```bash
 cd seven-firmware-samples
@@ -96,7 +97,7 @@ commands below from this directory.
 
 ## 4. Build Hello World
 
-Build Zephyr's Hello World sample for Seven's non-secure nRF9151 target:
+Build Zephyr's Hello World sample for the Seven nRF9151 non-secure target:
 
 ```bash
 west build -p always -b seven/nrf9151/ns ../zephyr/samples/hello_world
@@ -133,11 +134,11 @@ includes:
 >Hello World! seven/nrf9151/ns
 >```
 
-You have now built, flashed, and run your first application on Seven.
+You have now built, flashed, and run your first application on Seven nRF9151.
 
 ## Next: explore cellular connectivity
 
-Seven's defining feature is its integrated LTE-M/NB-IoT modem. A useful next
+Seven nRF9151's defining feature is its integrated LTE-M/NB-IoT modem. A useful next
 step is the nRF Connect SDK
 [AT Client sample](https://docs.nordicsemi.com/bundle/ncs-latest/page/nrf/samples/cellular/at_client/README.html),
 which exposes the modem's AT command interface over UART.
@@ -152,10 +153,10 @@ Then flash it with `west flash` and follow the sample documentation to interact
 with the modem. More examples are available in the
 [nRF Connect SDK cellular samples](https://docs.nordicsemi.com/bundle/ncs-latest/page/nrf/samples/cellular.html).
 
-## Seven samples
+## Seven nRF9151 samples
 
-These samples demonstrate Seven's onboard peripherals and mikroBUS expansion
-sockets:
+These samples demonstrate Seven nRF9151's onboard peripherals and mikroBUS
+expansion sockets:
 
 - [Temperature & Humidity](samples/temp_and_hum/README.md) reads an HTS221
   sensor using a Temp&Hum Click board.
@@ -165,7 +166,7 @@ sockets:
 You can also use the wider collections of
 [Zephyr samples](https://docs.zephyrproject.org/latest/samples/index.html) and
 [nRF Connect SDK samples](https://docs.nordicsemi.com/bundle/ncs-latest/page/nrf/samples.html)
-with Seven. Use `seven/nrf9151/ns` as the board target and check each sample's
+with Seven nRF9151. Use `seven/nrf9151/ns` as the board target and check each sample's
 hardware and configuration requirements.
 
 ## Contributing and license

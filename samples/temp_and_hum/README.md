@@ -5,7 +5,7 @@ Temp&Hum Click board.
 
 ## Hardware
 
-- A [Seven board](https://github.com/id8-engineering/seven-hardware)
+- A [Seven nRF9151 board](https://github.com/id8-engineering/seven-hardware)
 - A [Temp&Hum Click board](https://www.mikroe.com/temp-hum-click) installed in
   mikroBUS socket 1
 
@@ -17,7 +17,7 @@ from the `seven-firmware-samples` repository root.
 
 ## Build
 
-Build Zephyr's HTS221 sample with the Seven-specific devicetree overlay:
+Build Zephyr's HTS221 sample with the devicetree overlay for Seven nRF9151:
 
 ```bash
 west build -p always -b seven/nrf9151/ns ../zephyr/samples/sensor/hts221 -- \
